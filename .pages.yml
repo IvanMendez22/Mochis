@@ -10,8 +10,10 @@ content:
     type: collection
     path: productos
     format: json
-    filename: '{name}.json'
+    filename: '{primary}.json'
     subfolders: false
+    create:
+      label: Agregar artículo
     operations:
       rename: false
     view:
