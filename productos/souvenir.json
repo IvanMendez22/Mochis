@@ -1,0 +1,12 @@
+{
+  "name": "Souvenirs",
+  "price": 20,
+  "cat": "Souvenirs y libritos",
+  "desc": "Souvenirs personalizados para tu celebración.",
+  "photos": [
+    "/fotos/236.jpg",
+    "/fotos/239.jpg"
+  ],
+  "active": true,
+  "order": 6
+}

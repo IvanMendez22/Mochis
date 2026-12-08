@@ -1,0 +1,57 @@
+media:
+  input: public/fotos
+  output: /fotos
+  extensions: [jpg, jpeg, png, webp]
+  maxsize: 5MB
+  rename: safe
+content:
+  - name: productos
+    label: Artículos
+    type: collection
+    path: productos
+    format: json
+    filename: '{name}.json'
+    subfolders: false
+    operations:
+      rename: false
+    view:
+      primary: name
+      fields: [name, price, cat, active]
+    fields:
+      - name: name
+        label: Nombre del artículo
+        type: string
+        required: true
+      - name: price
+        label: Precio en pesos uruguayos
+        type: number
+        required: true
+        options:
+          min: 0
+      - name: cat
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values: [Cajitas y bolsitas, Decoración, Souvenirs y libritos, Combos, Otros]
+      - name: desc
+        label: Descripción
+        type: text
+        required: true
+      - name: size
+        label: Medidas (opcional)
+        type: string
+      - name: photos
+        label: Fotos del artículo
+        type: image
+        required: true
+        options:
+          multiple: true
+      - name: active
+        label: Visible en la tienda
+        type: boolean
+        default: true
+      - name: order
+        label: Orden en el catálogo (menor número primero)
+        type: number
+        default: 99

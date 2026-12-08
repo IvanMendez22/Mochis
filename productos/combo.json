@@ -1,0 +1,11 @@
+{
+  "name": "Combo promocional",
+  "price": 1500,
+  "cat": "Combos",
+  "desc": "10 Milk Box simples, 10 libritos para colorear (con colores y mini stickers) y 1 cake topper.",
+  "photos": [
+    "/fotos/273.jpg"
+  ],
+  "active": true,
+  "order": 10
+}

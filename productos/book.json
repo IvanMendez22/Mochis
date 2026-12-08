@@ -1,0 +1,11 @@
+{
+  "name": "Libritos para colorear",
+  "price": 90,
+  "cat": "Souvenirs y libritos",
+  "desc": "Incluye colores y plancha de mini stickers.",
+  "photos": [
+    "/fotos/250.jpg"
+  ],
+  "active": true,
+  "order": 7
+}

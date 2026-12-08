@@ -1,0 +1,13 @@
+{
+  "name": "Cake toppers",
+  "price": 470,
+  "cat": "Decoración",
+  "desc": "Adorno personalizado para tortas.",
+  "size": "20 cm de alto",
+  "photos": [
+    "/fotos/211.jpg",
+    "/fotos/220.jpg"
+  ],
+  "active": true,
+  "order": 4
+}

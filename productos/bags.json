@@ -1,0 +1,12 @@
+{
+  "name": "Bolsitas de sorpresitas",
+  "price": 35,
+  "cat": "Cajitas y bolsitas",
+  "desc": "Bolsitas personalizadas para tus sorpresitas.",
+  "size": "13 × 9 × 4,5 cm",
+  "photos": [
+    "/fotos/198.jpg"
+  ],
+  "active": true,
+  "order": 3
+}

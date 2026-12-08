@@ -1,0 +1,12 @@
+MOCHIS PAPELERÍA — CATÁLOGO ADMINISTRABLE
+
+1. Crear una cuenta en https://github.com y un repositorio privado llamado mochis-papeleria. Subir todos los archivos de este ZIP descomprimido, incluyendo .pages.yml, respetando sus carpetas. No subir dist/ (se genera automáticamente). Se puede usar GitHub Desktop para incluir los archivos ocultos.
+2. Entrar en https://dash.cloudflare.com, crear proyecto Pages conectado a GitHub (Workers & Pages > Pages > Import an existing Git repository). Elegir el repositorio y la rama main. Framework: None. Build command: node build.mjs. Build output directory: dist. Root directory: dejar vacío. Publicar. Cloudflare asignará una URL pages.dev según disponibilidad.
+3. Entrar en https://app.pagescms.org con la cuenta de GitHub, autorizar el acceso solo al repositorio de Mochis y abrirlo. El archivo .pages.yml configura la sección Artículos y la biblioteca de fotos.
+4. Artículos > New entry: ingresar nombre, precio en UYU, categoría, descripción, medidas opcionales, fotos, visible, orden. Guardar. El cambio queda en GitHub; Cloudflare vuelve a publicar automáticamente. Editar un artículo existente para cambiar sus datos. Desactivar Visible para retirarlo sin borrarlo.
+5. Para cambiar el combo destacado editar el artículo existente Combo promocional (combo.json). Si se desactiva, la sección destacada se oculta. Para recuperar una publicación anterior, usar el historial de GitHub o los despliegues de Cloudflare.
+6. Opcional: registrar un dominio propio y añadirlo en Custom domains del proyecto Pages; seguir los pasos DNS indicados por Cloudflare. No compartir contraseñas ni claves de acceso.
+
+El catálogo contiene los 10 artículos originales. WhatsApp: +59893572134. Los pedidos siguen siendo consultas por WhatsApp; no hay cobros en la web. Los planes gratuitos tienen condiciones y límites. No se ha publicado ni conectado a cuentas externas aún. La integración CMS requiere autorización en las cuentas del titular.
+
+Prueba local (opcional, con Node.js): ejecutar node build.mjs desde esta carpeta. Servir dist con un servidor HTTP local (por ejemplo, python -m http.server 8000 --directory dist) y abrir http://localhost:8000.

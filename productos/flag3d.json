@@ -1,0 +1,11 @@
+{
+  "name": "Banderines con relieve",
+  "price": 40,
+  "cat": "Decoración",
+  "desc": "Banderín personalizado con relieve.",
+  "photos": [
+    "/fotos/259.jpg"
+  ],
+  "active": true,
+  "order": 9
+}

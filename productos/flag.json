@@ -1,0 +1,11 @@
+{
+  "name": "Banderines simples",
+  "price": 20,
+  "cat": "Decoración",
+  "desc": "Banderín personalizado en una sola capa.",
+  "photos": [
+    "/fotos/253.jpg"
+  ],
+  "active": true,
+  "order": 8
+}

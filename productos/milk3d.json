@@ -1,0 +1,12 @@
+{
+  "name": "Milk Box con relieve",
+  "price": 60,
+  "cat": "Cajitas y bolsitas",
+  "desc": "Cajita con apliques en relieve que simulan 3D.",
+  "size": "16 × 7 × 7 cm",
+  "photos": [
+    "/fotos/189.jpg"
+  ],
+  "active": true,
+  "order": 2
+}

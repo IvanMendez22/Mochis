@@ -1,0 +1,13 @@
+{
+  "name": "Minis cake toppers",
+  "price": 15,
+  "cat": "Decoración",
+  "desc": "Adorno en una sola capa.",
+  "size": "10 cm",
+  "photos": [
+    "/fotos/214.jpg",
+    "/fotos/217.jpg"
+  ],
+  "active": true,
+  "order": 5
+}

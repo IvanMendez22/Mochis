@@ -1,0 +1,12 @@
+{
+  "name": "Milk Box",
+  "price": 40,
+  "cat": "Cajitas y bolsitas",
+  "desc": "Cajita para golosinas o sorpresitas.",
+  "size": "16 × 7 × 7 cm",
+  "photos": [
+    "/fotos/192.jpg"
+  ],
+  "active": true,
+  "order": 1
+}
